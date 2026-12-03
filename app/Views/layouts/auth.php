@@ -21,12 +21,12 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <link rel="stylesheet" href="<?= htmlspecialchars(
-        $basePath . '/css/app.css?v=20261018-import-mobile',
+        $basePath . '/css/app.css?v=20261016-finance',
         ENT_QUOTES,
         'UTF-8'
     ) ?>">
 
-    <link rel="stylesheet" href="<?= \App\Core\Html::escape($basePath . '/css/searchable-select.css?v=20261018-position') ?>">
+    <link rel="stylesheet" href="<?= \App\Core\Html::escape($basePath . '/css/searchable-select.css?v=1') ?>">
     <?php require __DIR__ . '/theme-head.php'; ?>
 </head>
 
@@ -52,7 +52,7 @@
     </div>
 
     <script src="<?= \App\Core\Html::escape($basePath . '/js/theme.js?v=20261015-graphite-theme') ?>"></script>
-    <script src="<?= \App\Core\Html::escape($basePath . '/js/searchable-select.js?v=20261018-position') ?>"></script>
+    <script src="<?= \App\Core\Html::escape($basePath . '/js/searchable-select.js?v=1') ?>"></script>
 </body>
 
 </html>

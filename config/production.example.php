@@ -6,7 +6,7 @@ declare(strict_types=1);
 return [
     'app' => [
         'environment' => 'production',
-        'base_path' => '/UaiMoney-MVP/public',
+        'base_path' => '/UaiMoney-MVP',
     ],
     'mail' => [
         'host' => 'smtp.gmail.com',
@@ -15,6 +15,6 @@ return [
         'from' => 'PabloHAlves99@gmail.com',
         'from_name' => 'UaiMoney',
         'password' => '', // New Google app password, not the account password.
-        'site_url' => 'https://uaimoney.cloud/UaiMoney-MVP/public',
+        'site_url' => 'https://uaimoney.cloud/UaiMoney-MVP',
     ],
 ];

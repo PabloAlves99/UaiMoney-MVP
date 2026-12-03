@@ -1,3 +1,7 @@
+SetEnv UAIMONEY_ENV production
+SetEnv UAIMONEY_BASE_PATH "/UaiMoney-MVP/public"
+
+
 DirectoryIndex index.php
 
 RewriteEngine On

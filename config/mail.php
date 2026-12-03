@@ -9,7 +9,7 @@ $config = [
     'from' => 'PabloHAlves99@gmail.com',
     'from_name' => 'UaiMoney',
     // Full public application address, including a subdirectory when applicable.
-    'site_url' => getenv('UAIMONEY_SITE_URL') ?: 'https://uaimoney.cloud/UaiMoney-MVP/public',
+    'site_url' => getenv('UAIMONEY_SITE_URL') ?: 'https://uaimoney.cloud/UaiMoney-MVP',
 ];
 $local = __DIR__ . '/mail.local.php';
 require_once dirname(__DIR__) . '/app/Core/DeploymentConfig.php';
